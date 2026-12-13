@@ -1,0 +1,14 @@
+{
+  "name": "ui-testing-playwright",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Playwright UI regression suite against the Swag Labs demo storefront",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "report": "playwright show-report reports/html"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.0"
+  }
+}

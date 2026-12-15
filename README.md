@@ -74,8 +74,7 @@ npx playwright test -g "totals add up"
 
 ## Links
 
-- Repository: https://github.com/Gsj0/ui-testing-playwright
+- X thread: https://x.com/usifZcs/status/2132415049394160113
 - Write-up: https://dev.to/usifz/what-automating-a-demo-storefront-taught-me-that-manual-testing-missed-3a45
-- More writing: https://dev.to/usifz
-- X: https://x.com/usifZcs
+- Repository: https://github.com/Gsj0/ui-testing-playwright
 - Tags: #QA #TestAutomation #Playwright #JavaScript

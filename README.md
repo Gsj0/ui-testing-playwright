@@ -71,3 +71,11 @@ npx playwright test -g "totals add up"
 - No visual regression and no accessibility assertions; those are separate disciplines and are not faked here.
 - The target is a demo app with deliberate defects. The suite proves the flow works for a standard user and that the known defects are still present, nothing more.
 - The API layer behind the storefront is not tested here; the storefront has no public API.
+
+## Links
+
+- Repository: https://github.com/Gsj0/ui-testing-playwright
+- Write-up: https://dev.to/usifz/what-automating-a-demo-storefront-taught-me-that-manual-testing-missed-3a45
+- More writing: https://dev.to/usifz
+- X: https://x.com/usifZcs
+- Tags: #QA #TestAutomation #Playwright #JavaScript
